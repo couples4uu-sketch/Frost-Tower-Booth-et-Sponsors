@@ -1,0 +1,68 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: linear-gradient(180deg, #0b2239 0%, #123a5c 55%, #1b5a86 100%);
+  color: #eaf6ff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+#app { width: min(460px, 100%); text-align: center; position: relative; }
+h1 { font-size: 2rem; letter-spacing: .5px; text-shadow: 0 2px 12px rgba(125,211,252,.55); }
+.tagline { color: #bfe3ff; margin: 4px 0 14px; }
+#hud { display: flex; gap: 8px; justify-content: center; margin-bottom: 12px; }
+.stat {
+  background: rgba(255,255,255,.10);
+  border: 1px solid rgba(191,227,255,.35);
+  border-radius: 12px;
+  padding: 6px 0;
+  flex: 1;
+}
+.stat .label { display: block; font-size: .68rem; text-transform: uppercase; letter-spacing: 1.5px; color: #9fd3f5; }
+.stat span:last-child { font-size: 1.45rem; font-weight: 700; }
+.stat.low-time { background: rgba(248,113,113,.22); border-color: rgba(252,165,165,.8); }
+.stat.low-time span:last-child { color: #fecaca; }
+#game {
+  width: 100%;
+  height: auto;
+  background: linear-gradient(180deg, rgba(186,230,253,.16), rgba(14,60,96,.35));
+  border: 2px solid rgba(191,227,255,.45);
+  border-radius: 16px;
+  cursor: pointer;
+  touch-action: none; /* taps drop blocks, never scroll or zoom the booth screen */
+}
+#overlay {
+  position: absolute;
+  left: 50%;
+  top: 54%;
+  transform: translate(-50%, -50%);
+  width: min(380px, 92%);
+  background: rgba(7, 32, 54, .92);
+  border: 1px solid rgba(191,227,255,.5);
+  border-radius: 18px;
+  padding: 22px 18px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.45);
+}
+#overlay.hidden { display: none; }
+#overlay { cursor: pointer; }
+#overlay h2 { font-size: 1.6rem; margin-bottom: 8px; }
+#overlay p { color: #cfeaff; line-height: 1.45; margin-bottom: 16px; }
+#start-btn {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #08304d;
+  background: linear-gradient(180deg, #bae6fd, #38bdf8);
+  border: none;
+  border-radius: 999px;
+  padding: 14px 34px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(56,189,248,.45);
+}
+#start-btn:hover { filter: brightness(1.07); }
+#leaderboard { margin-top: 16px; text-align: left; font-size: .95rem; }
+#leaderboard h3 { text-align: center; margin-bottom: 6px; color: #9fd3f5; }
+#leaderboard ol { padding-left: 26px; line-height: 1.6; }
+footer { margin-top: 12px; color: #8fc3e8; font-size: .82rem; }

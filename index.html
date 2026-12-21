@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Frost Tower Booth — Cloud9 Event Mini Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <h1>❄️ Frost Tower Booth</h1>
+    <p class="tagline">Stack the ice. Beat the clock. One tap is all it takes!</p>
+    <div id="hud">
+      <div class="stat"><span class="label">Score</span><span id="score">0</span></div>
+      <div class="stat"><span class="label">Height</span><span id="height">0</span></div>
+      <div class="stat"><span class="label">Time</span><span id="time">60</span></div>
+      <div class="stat"><span class="label">Best</span><span id="best">0</span></div>
+    </div>
+  </header>
+
+  <canvas id="game" width="420" height="560" aria-label="Frost Tower Booth game area"></canvas>
+
+  <div id="overlay">
+    <h2 id="overlay-title">Ready to stack?</h2>
+    <p id="overlay-text">Tap, click, or press Space to drop each ice block.<br>
+    Line it up perfectly for bonus points. You have 60 seconds!</p>
+    <button id="start-btn" type="button">▶ Start game</button>
+    <div id="leaderboard"></div>
+  </div>
+
+  <footer>
+    <p>Built by paulllli for the Cloud9 x JetBrains hackathon · Event Mini Game</p>
+  </footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>

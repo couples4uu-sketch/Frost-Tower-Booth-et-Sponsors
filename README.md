@@ -34,3 +34,5 @@ a laptop, or a phone.
 ## License
 
 MIT — see `LICENSE`.
+  How AI helped me build Frost Tower Booth
+I am a Snapchat Lens creator, and Frost Tower Booth is my first web mini game for an event booth. AI helped me turn my ice tower idea into a simple 60-second game that anyone can play with one touch. It helped me plan the game, write the code, check the rules, and prepare the GitHub repository and the Devpost text. JetBrains tools are part of my workflow for this project, and I will name the exact tool and its role in my final submission.

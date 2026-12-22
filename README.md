@@ -19,9 +19,8 @@ a laptop, or a phone.
 ## Tech
 
 - Plain HTML, CSS, and JavaScript (Canvas 2D). No dependencies, no build step.
-- JetBrains tool used: none yet. The Cloud9 JetBrains licences were activated
-  on 21 December 2026; this line must name the exact tool only after it has
-  really been used on this code. Do not submit before updating this line.
+- JetBrains WebStorm 2026.3.2 was used to run a command-line code inspection
+  on index.html, style.css, and game.js.
 - All names, art, and code are original. No third-party game assets or music.
 
 ## Files
@@ -35,4 +34,4 @@ a laptop, or a phone.
 
 MIT — see `LICENSE`.
   How AI helped me build Frost Tower Booth
-I am a Snapchat Lens creator, and Frost Tower Booth is my first web mini game for an event booth. AI helped me turn my ice tower idea into a simple 60-second game that anyone can play with one touch. It helped me plan the game, write the code, check the rules, and prepare the GitHub repository and the Devpost text. JetBrains tools are part of my workflow for this project, and I will name the exact tool and its role in my final submission.
+I am a Snapchat Lens creator, and Frost Tower Booth is my first web mini game for an event booth. AI helped me turn my ice tower idea into a simple 60-second game that anyone can play with one touch. It helped me plan the game, write the code, check the rules, and prepare the GitHub repository and the Devpost text. I used JetBrains WebStorm 2026.3.2 to run a command-line code inspection on the game files.
